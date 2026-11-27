@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="beyond_the_horizon"
+version="1.0.0"
+displayName="Beyond the Horizon"
+description='''
+Mod de exploración: localizaciones geográficas extraordinarias (montañas huecas, valles ocultos,
+islas flotantes, grandes cavernas, mesetas y arcos gigantes), atlas de exploración con interfaz propia,
+brújula del horizonte y efectos ambientales.
+'''
+
+[[dependencies.beyond_the_horizon]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.beyond_the_horizon]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"

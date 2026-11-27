@@ -1,0 +1,34 @@
+{
+  "structures": [
+    {
+      "structure": "beyond_the_horizon:hollow_mountain",
+      "weight": 8
+    },
+    {
+      "structure": "beyond_the_horizon:hidden_valley",
+      "weight": 8
+    },
+    {
+      "structure": "beyond_the_horizon:floating_islands",
+      "weight": 4
+    },
+    {
+      "structure": "beyond_the_horizon:great_cavern",
+      "weight": 8
+    },
+    {
+      "structure": "beyond_the_horizon:plateau",
+      "weight": 6
+    },
+    {
+      "structure": "beyond_the_horizon:giant_arch",
+      "weight": 5
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 1847204953,
+    "spacing": 44,
+    "separation": 16
+  }
+}
